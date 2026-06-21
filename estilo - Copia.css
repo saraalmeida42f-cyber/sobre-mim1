@@ -1,0 +1,47 @@
+
+
+/* Reseta margens e padding para garantir que nada "vaze" para fora da tela */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #c1daf3;
+    padding: 20px;
+    text-align: center; /* Centraliza textos globalmente */
+}
+
+/* O Título centralizado */
+h1 { 
+    color: #2c3e50; 
+    margin-bottom: 25px; 
+    text-align: center; /* Garante o título no centro */
+    font-size: 2em;
+}
+
+/* Estilo das Seções (Caixas Brancas) */
+section {
+    background: white;
+    padding: 25px;
+    margin: 20px auto; /* Centraliza a caixa na horizontal */
+    width: 90%; /* Responsivo: ocupa 90% da largura no celular */
+    max-width: 600px; /* Limita o tamanho no computador */
+    border-left: 8px solid #8fcbf3;
+    border-radius: 12px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+    text-align: center; /* Centraliza todo o conteúdo (foto e texto) dentro da caixa */
+}
+
+/* Ajuste específico para a lista de hobbies ficar alinhada dentro da caixa centralizada */
+section ul {
+    display: inline-block;
+    text-align: left; /* Mantém o texto da lista legível à esquerda */
+    margin-top: 15px;
+}
+
+/* Estilo do Rodapé */
+footer { 
+    margin-top: 40px; 
+    padding: 20px; 
+    color: #2c3e50; 
+    font-weight: bold;
+}
